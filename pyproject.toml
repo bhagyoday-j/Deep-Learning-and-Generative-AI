@@ -1,0 +1,17 @@
+[project]
+name = "deep-learning-and-generative-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "bhagyoday-j", email = "bmj3112005@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+deep-learning-and-generative-ai = "deep_learning_and_generative_ai:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
